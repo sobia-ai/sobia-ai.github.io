@@ -2,7 +2,7 @@
 
 I build funnels, CRM pipelines and follow-up automations for service businesses, and connect them to other tools.
 
-Live portfolio: https://sobia.github.io
+Live portfolio: https://sobia-ai.github.io
 
 What I work with:
 - GoHighLevel: funnels, CRM, pipelines, workflows
